@@ -1,0 +1,83 @@
+Skupiny podobných / obalených textov na zjednotenie: 26
+Tip: Ak preložíte základný výraz (napr. Portcrystal), nástroj pri importe automaticky
+     doplní aj nepreložené varianty s <COLOR>/<SIZE> alebo VEĽKÝMI PÍSMENAMI.
+==============================================================================
+
+[2x] a godsbane blade whose purpose\nhas been served. rovall's soul\nhas left it and returned to the\nfallen dragon.
+    L4567: A Godsbane blade whose purpose\nhas been served. Rovall's soul\nhas left it and returned to the\nFallen Dragon.
+    L4568: A Godsbane Blade whose purpose\nhas been served. Rovall's soul\nhas left it and returned to the\nFallen Dragon.
+[2x] atsushi yamaki
+    L9255: Atsushi Yamaki
+    L11183: Atsushi Yamaki 
+[2x] benjamin drumeaux
+    L9747: Benjamin Drumeaux 
+    L11257: Benjamin Drumeaux
+[2x] buy
+    L2755: Buy
+    L16241:  Buy
+[2x] dawn
+    L7519: dawn
+    L7799: Dawn
+[2x] dez hsieh
+    L9635: DEZ Hsieh
+    L11199: Dez Hsieh
+[2x] digital hearts co., ltd.
+    L9110: Digital Hearts Co., Ltd.
+    L11263: DIGITAL HEARTS Co., Ltd.
+[2x] digital hearts seoul co., ltd.
+    L9114: Digital Hearts Seoul Co., Ltd.
+    L11277: DIGITAL HEARTS Seoul Co., Ltd.
+[2x] g-get me out of here! now!
+    L20248: G-Get me out of here! Now!
+    L30278: G-get me out of here! Now!
+[2x] i understand.
+    L8686: I Understand.
+    L40244: I understand.
+[2x] localsoft, s.l.
+    L9113: Localsoft, S.L.
+    L11286: LOCALSOFT, S.L.
+[2x] map
+    L13618: Map
+    L15833: MAP
+[2x] naoki toyama
+    L10207: Naoki Toyama
+    L11025: Naoki Toyama 
+[2x] no!
+    L24018: NO!
+    L25603: No!
+[2x] online store
+    L12829: Online Store
+    L16698: ONLINE STORE
+[2x] player
+    L9888: Player 
+    L13995: Player
+[2x] recording engineer
+    L9215: Recording Engineer 
+    L11224: Recording Engineer
+[2x] sell
+    L2756: Sell
+    L16258:  Sell
+[2x] sell items
+    L2805: Sell items
+    L2836: Sell Items
+[2x] shimpei takasugi
+    L10777: Shimpei Takasugi
+    L11424: Shimpei Takasugi 
+[2x] sound designer
+    L9228: Sound Designer
+    L11261: Sound Designer 
+[2x] start game
+    L12822: Start Game
+    L15994: START GAME
+[2x] tailor equipment
+    L2828: Tailor equipment
+    L13578: Tailor Equipment
+[2x] taira miyashita
+    L10656: Taira Miyashita
+    L11379: Taira Miyashita 
+[2x] tashinga bepete
+    L9966: Tashinga Bepete
+    L11085: Tashinga Bepete 
+[2x] tetsuya ohno
+    L10779: Tetsuya Ohno
+    L11444: Tetsuya Ohno 
